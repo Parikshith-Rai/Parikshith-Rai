@@ -13,7 +13,7 @@
       font-family: 'JetBrains Mono';
       font-style: normal;
       font-weight: 700;
-      src: url(data:font/woff2;base64,d09GMgABAAAAAAQMABAAAAAAB8AAAAOyAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwAVBEICoRghAwLEAABNgIkAxAEIAWEJgcgDAcbRgbIngV2w3URSuJSh2HBAZqPF0KFECxbmdmltaLQVYGjKzxCYU/jEAqMKFVhTP0mX717zQ96by8VkS+xYgrpNmOVPYHbGSl2+6KjzMOMwyQImIv/q9M0pQFmPIsRj3HoLF8r559KxVbsxzt5qSCteQfNvFhI37UNupsUrKuLCzQCUgiFEKg3KAmyLZTrwU8J3/8BAvWm5fAY0BqxK7paIQSm9CvzxOM4VJEXWQjALpsep4AWGyCp40rD3J0F4BpW6fuff/cxfwcpGgXk6tUjkNP5FKO8hVAr0ckDkzzO6+q7EODsVDQjoUInL4WQ0QoQSIjqfAF5ApD/QKJAJ0+BTl7WgUa1UmkVioxD/0EF02n7f//ezdO7ILjBENP0P0ANaEY9XkHUA8qPP2vW1i3URjQHDQwkBboCHQHGAL0t0Lj1YcLq+0kVCw8fZgSOPQhcvIeMnyUaMY+MP3q0zQNDwPjdgIXrUDlDMDx4AJX79wO966NJfTneg3hOCD6A7DQaZ5o8xxpvl5PvmBZOIuOnesacgMrxQOT43COEeevfxiOi6vXBsAYiYZPp2LleZR+z8SQ0VZk+b/9pqNzJPPRky+EnY7m7z/rPzYxZXnhuc6gyPT1EeQqWImspp9pDhovZKJl4pih7Z78uxhBtb9cwSbbacmHjYDPYXmEbrtxRkDPVaIw1RtvadEyaswkHn2tPdf3pOlULhRHVEcgVXCqXo7RJJK4t5Qqb8M9QKvoMbzJxV5IFKSk4/xMTQHXfvf9WrCzA9ZURjhOHQTCrm0hiQQ2O5ODw+CMy8arlaDsURtxQRrHQuRKHOA1Dy+az8tUlJRX5mWtKW1FlhsDJto80NjfiLxZnbmT3EHmpQjOTTDBUlwoElaVEA5klMPFSe0msDZnFlwAEcq08cHh1iyuU/t/Ps/gLX3d3rgV8Pb394yf9f2qzeX4QqiUIfoEjTwa4f+FtAOHqLfIErDJRlOCjYUNQ4xJq3UD11MUKiQYXUIiyDi/wp4Aw6DykWi9QWDMDpWluqNJPKFSblCEKGnVDtVov0KJR/XvUKgB7MC0qtJLoUqFZgyomNRrUqddFqkYXrg4VGrTqpIBphSnGhWlWzahGh04NMK3SoEqgypUvtKdxJq0UG2m8Zy7agUpS8/bFPJg2/TqeEkmDKguCafQNrKaeC+6i1gHTqEaVLmk4unWph+nA5rwtETa24WyqUqXqNAy+rlulElUwLUqtRkufqObz5Mr7roECIf0B+T+922sZAA==) format('woff2');
+      src: url(data:font/woff2;base64,d09GMgABAAAAAARcABAAAAAACDQAAAQBAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwAVBEICoVMhGQLEgABNgIkAxIEIAWEJgcgDAcboAZRVFE6yb4osI2Zgx9CN2bjEmLB67FAlhVjWZzPnyZv8AiPEQT7fZvdJ2cqSTQdjfQTnZAI/RohQQmiqZhlQjr54T3tpekOyRmTw9YDlA6qmK7LDmwP/CXZ9vAJsf/LGgsTye5WbEGkSRhDBjP/SPifa+pFAd7z+3jiMx6dLdu6sANkRpEgVc9P5N7ERlQuA+cNY1dehDgC7YAUQiEEWo0bBrnaxdXQRQkPQI1qUdGIaqT2uVrBBT2gzbgyG+OTirwJ/cAjtjyeoOsMJC0M2bD2egF4aVv1vL1vlL/mSJyGvPgZJBfzC6aFCKFZop8I80TPjkVA8PRpHUiX0E+sEDK6AQIJUecnsgHyP0gU6IcK9BM7A9o1S6VtNIUM1YFtNLkMVZF21w2n7BQAIMQDXaAZdAPt+EccAVCe/N1TNresNfd2to+NLR02oBvegjdhHFbdgHNrAkMW3RumnRMIhONePz73LuI7I+VSLOILBo/x12C+O9ica+A9Lanx+8F77x4egiHdARM3tyJoC5cfRKUqrqMabaq6lUy/rZlzInwnK+Yc5z3WhmjOBhFmw4LNBeKrru4OQwgkoNEcPVupmEbDLYRUKtpL3ncKvLfxhgGb7mFzisNkbf3coLI+gM25B15/xMEHqw999sbsOmO9hNQB8xLOrupZGhbWo/QkJBU5KWVjj4lJ6bRcejoxasPYqgE1/RvbKlJlDSYq1zbeAQ0TE9wM1RQfPc3GDeT6N7irUlXNdgbemk4Kf4STJkjIM0vk2kxlplxrluTlmxKFuXb2Ea2kH7FeLnN5eM6IEQz6URIoG/v4yYek0nhmDCk5Jp0IOUqDXZafY2RkTRlZ2ZOK8hfO222DhHwrqahTZxY05YfyNDk7Mq48OVkbF7GYcNGl4TnN6Y2TbA4beyEpYkX6KGnWyNzaVLmkxkDk5OgIaY08LUeTNXK0LG15RNJF2BSsqkrNGhmv5GSEPitfbXEqC4qcarWzkAnzfNw6oFMjd1auSiEzMhmjUHXAmxZFKn70Qbyzpaf6azOKvgDg650NSwBfH9769FP9f2Q2oK94hFqC4HcZs1HD3PeMgDCeL7KhXgSFZNlU0skgaPZcs1fq1psVEm1uFKJswSe/YgjjzkFq9gkKh2ZAaVErVEblcrV54byg3SDUmn2CLu1av6NuGB7jOWm5FBBoOVjpaRhZmVkIChkJMnloWbm0K8Fz4SXJxHMw4Bh5tLPiuYSiJaNRqJ6GUE6FVrZ1qRSyoVUzKvyGxy/PwnMby7OXWCgaabtCVecQYzMrPKWcB8/GSE8QKkMHgQXPgzWxY7oEbpSvRCCYWWsf10EnmR7PiVAHJfboi4My5HsIDYTsd2FffAAA) format('woff2');
     }
     svg {
       font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -155,11 +155,7 @@
     <rect x="34" y="33" width="8" height="8" rx="2" fill="#DB69CA"/>
     <rect x="45" y="33" width="8" height="8" rx="2" fill="#942A85"/>
     <rect x="56" y="33" width="8" height="8" rx="2" fill="#57164E"/>
-  <text x="74" y="42" font-size="13" font-weight="700" fill="#FCF7FB" letter-spacing="0.06em">STATS</text>
-      <rect x="494.8" y="26" width="101.2" height="22" rx="6" fill="#231121" stroke="#2D1A2B" stroke-width="1"/>
-      <rect x="502.8" y="34" width="6" height="6" rx="1.5" fill="#DB69CA"/>
-      <text x="513.8" y="41" font-size="10.5" font-weight="400" fill="#B091AC">Sample data</text>
-    
+  <text x="74" y="42" font-size="13" font-weight="700" fill="#FCF7FB" letter-spacing="0.06em">STATS</text><text x="596" y="42" font-size="12" font-weight="400" fill="#B091AC" text-anchor="end">2 followers</text>
     <line x1="34" y1="58" x2="596" y2="58" stroke="#2D1A2B" stroke-width="1"/>
     <rect x="68" y="264" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
     <rect x="68" y="246" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
@@ -181,7 +177,7 @@
     <rect class="bk_0_7" x="68" y="138" width="54" height="14" rx="3.5" fill="#DB69CA"/>
     <rect class="bk_0_8" x="68" y="120" width="54" height="14" rx="3.5" fill="#FF9BF0"/>
     <rect class="bk_0_9" x="68" y="102" width="54" height="14" rx="3.5" fill="#FF9BF0"/>
-    <g class="nv_0"><rect x="69" y="69" width="52" height="24" rx="5" fill="#130A12" opacity="0.92"/><text x="95" y="88" font-size="18" font-weight="700" fill="#FCF7FB" text-anchor="middle">184</text></g>
+    <g class="nv_0"><rect x="69" y="69" width="52" height="24" rx="5" fill="#130A12" opacity="0.92"/><text x="95" y="88" font-size="18" font-weight="700" fill="#FCF7FB" text-anchor="middle">289</text></g>
     <text x="95" y="302" font-size="12" font-weight="400" fill="#B091AC" text-anchor="middle">Commits</text>
     <rect x="178" y="264" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
     <rect x="178" y="246" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
@@ -193,12 +189,7 @@
     <rect x="178" y="138" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
     <rect x="178" y="120" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
     <rect x="178" y="102" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
-    <rect class="bk_1_0" x="178" y="264" width="54" height="14" rx="3.5" fill="#57164E"/>
-    <rect class="bk_1_1" x="178" y="246" width="54" height="14" rx="3.5" fill="#942A85"/>
-    <rect class="bk_1_2" x="178" y="228" width="54" height="14" rx="3.5" fill="#DB69CA"/>
-    <rect class="bk_1_3" x="178" y="210" width="54" height="14" rx="3.5" fill="#DB69CA"/>
-    <rect class="bk_1_4" x="178" y="192" width="54" height="14" rx="3.5" fill="#FF9BF0"/>
-    <g class="nv_1"><rect x="179" y="159" width="52" height="24" rx="5" fill="#130A12" opacity="0.92"/><text x="205" y="178" font-size="18" font-weight="700" fill="#FCF7FB" text-anchor="middle">14</text></g>
+    <g class="nv_1"><rect x="179" y="249" width="52" height="24" rx="5" fill="#130A12" opacity="0.92"/><text x="205" y="268" font-size="18" font-weight="700" fill="#FCF7FB" text-anchor="middle">0</text></g>
     <text x="205" y="302" font-size="12" font-weight="400" fill="#B091AC" text-anchor="middle">PRs</text>
     <rect x="288" y="264" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
     <rect x="288" y="246" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
@@ -210,11 +201,7 @@
     <rect x="288" y="138" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
     <rect x="288" y="120" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
     <rect x="288" y="102" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
-    <rect class="bk_2_0" x="288" y="264" width="54" height="14" rx="3.5" fill="#57164E"/>
-    <rect class="bk_2_1" x="288" y="246" width="54" height="14" rx="3.5" fill="#942A85"/>
-    <rect class="bk_2_2" x="288" y="228" width="54" height="14" rx="3.5" fill="#DB69CA"/>
-    <rect class="bk_2_3" x="288" y="210" width="54" height="14" rx="3.5" fill="#FF9BF0"/>
-    <g class="nv_2"><rect x="289" y="177" width="52" height="24" rx="5" fill="#130A12" opacity="0.92"/><text x="315" y="196" font-size="18" font-weight="700" fill="#FCF7FB" text-anchor="middle">9</text></g>
+    <g class="nv_2"><rect x="289" y="249" width="52" height="24" rx="5" fill="#130A12" opacity="0.92"/><text x="315" y="268" font-size="18" font-weight="700" fill="#FCF7FB" text-anchor="middle">0</text></g>
     <text x="315" y="302" font-size="12" font-weight="400" fill="#B091AC" text-anchor="middle">Issues</text>
     <rect x="398" y="264" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
     <rect x="398" y="246" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
@@ -226,11 +213,7 @@
     <rect x="398" y="138" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
     <rect x="398" y="120" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
     <rect x="398" y="102" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
-    <rect class="bk_3_0" x="398" y="264" width="54" height="14" rx="3.5" fill="#57164E"/>
-    <rect class="bk_3_1" x="398" y="246" width="54" height="14" rx="3.5" fill="#942A85"/>
-    <rect class="bk_3_2" x="398" y="228" width="54" height="14" rx="3.5" fill="#DB69CA"/>
-    <rect class="bk_3_3" x="398" y="210" width="54" height="14" rx="3.5" fill="#FF9BF0"/>
-    <g class="nv_3"><rect x="399" y="177" width="52" height="24" rx="5" fill="#130A12" opacity="0.92"/><text x="425" y="196" font-size="18" font-weight="700" fill="#FCF7FB" text-anchor="middle">7</text></g>
+    <g class="nv_3"><rect x="399" y="249" width="52" height="24" rx="5" fill="#130A12" opacity="0.92"/><text x="425" y="268" font-size="18" font-weight="700" fill="#FCF7FB" text-anchor="middle">0</text></g>
     <text x="425" y="302" font-size="12" font-weight="400" fill="#B091AC" text-anchor="middle">Stars</text>
     <rect x="508" y="264" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
     <rect x="508" y="246" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
@@ -243,12 +226,10 @@
     <rect x="508" y="120" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
     <rect x="508" y="102" width="54" height="14" rx="3.5" fill="#231121" opacity="0.4"/>
     <rect class="bk_4_0" x="508" y="264" width="54" height="14" rx="3.5" fill="#57164E"/>
-    <rect class="bk_4_1" x="508" y="246" width="54" height="14" rx="3.5" fill="#942A85"/>
-    <rect class="bk_4_2" x="508" y="228" width="54" height="14" rx="3.5" fill="#DB69CA"/>
-    <rect class="bk_4_3" x="508" y="210" width="54" height="14" rx="3.5" fill="#FF9BF0"/>
-    <g class="nv_4"><rect x="509" y="177" width="52" height="24" rx="5" fill="#130A12" opacity="0.92"/><text x="535" y="196" font-size="18" font-weight="700" fill="#FCF7FB" text-anchor="middle">6</text></g>
+    <rect class="bk_4_1" x="508" y="246" width="54" height="14" rx="3.5" fill="#FF9BF0"/>
+    <g class="nv_4"><rect x="509" y="213" width="52" height="24" rx="5" fill="#130A12" opacity="0.92"/><text x="535" y="232" font-size="18" font-weight="700" fill="#FCF7FB" text-anchor="middle">2</text></g>
     <text x="535" y="302" font-size="12" font-weight="400" fill="#B091AC" text-anchor="middle">Repos</text>
     <line x1="34" y1="282" x2="596" y2="282" stroke="#2D1A2B" stroke-width="1"/>
-    <text x="596" y="326" font-size="10.5" font-weight="400" fill="#B091AC" text-anchor="end">log scale · 12 followers</text>
+    <text x="596" y="326" font-size="10.5" font-weight="400" fill="#B091AC" text-anchor="end">log scale · 2 followers</text>
   
 </svg>
