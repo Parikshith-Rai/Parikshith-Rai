@@ -86,13 +86,13 @@
       }
     }
   ]]></style>
-  <rect x="0.5" y="0.5" width="1279" height="79" rx="16" fill="#130A12" stroke="#2D1A2B" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1279" height="79" rx="16" fill="#0B0F15" stroke="#1F2A38" stroke-width="1"/>
   
-    <rect x="44" y="32" width="14" height="14" rx="3.5" fill="#DB69CA"/>
-    <rect x="62" y="32" width="14" height="14" rx="3.5" fill="#942A85"/>
-    <rect x="80" y="32" width="14" height="14" rx="3.5" fill="#57164E"/>
-    <text x="108" y="45" font-size="16" font-weight="700" fill="#FCF7FB" letter-spacing="0.06em">PROJECTS</text>
-    <text x="218" y="44" font-size="13" font-weight="400" fill="#B091AC">selected work · 4 cards</text>
-    <rect class="mh m0" x="1124" y="34" width="10" height="10" rx="2.5" fill="#231121"/><rect class="mh m1" x="1138" y="34" width="10" height="10" rx="2.5" fill="#57164E"/><rect class="mh m2" x="1152" y="34" width="10" height="10" rx="2.5" fill="#942A85"/><rect class="mh m3" x="1166" y="34" width="10" height="10" rx="2.5" fill="#DB69CA"/><rect class="mh m4" x="1180" y="34" width="10" height="10" rx="2.5" fill="#FF9BF0"/><rect class="mh m5" x="1194" y="34" width="10" height="10" rx="2.5" fill="#231121"/><rect class="mh m6" x="1208" y="34" width="10" height="10" rx="2.5" fill="#57164E"/><rect class="mh m7" x="1222" y="34" width="10" height="10" rx="2.5" fill="#942A85"/>
+    <rect x="44" y="32" width="14" height="14" rx="3.5" fill="#2D7FF9"/>
+    <rect x="62" y="32" width="14" height="14" rx="3.5" fill="#1B559F"/>
+    <rect x="80" y="32" width="14" height="14" rx="3.5" fill="#16355E"/>
+    <text x="108" y="45" font-size="16" font-weight="700" fill="#EEF2F7" letter-spacing="0.06em">PROJECTS</text>
+    <text x="218" y="44" font-size="13" font-weight="400" fill="#8394A8">selected work · 4 cards</text>
+    <rect class="mh m0" x="1124" y="34" width="10" height="10" rx="2.5" fill="#151D28"/><rect class="mh m1" x="1138" y="34" width="10" height="10" rx="2.5" fill="#16355E"/><rect class="mh m2" x="1152" y="34" width="10" height="10" rx="2.5" fill="#1B559F"/><rect class="mh m3" x="1166" y="34" width="10" height="10" rx="2.5" fill="#2D7FF9"/><rect class="mh m4" x="1180" y="34" width="10" height="10" rx="2.5" fill="#69B1FF"/><rect class="mh m5" x="1194" y="34" width="10" height="10" rx="2.5" fill="#151D28"/><rect class="mh m6" x="1208" y="34" width="10" height="10" rx="2.5" fill="#16355E"/><rect class="mh m7" x="1222" y="34" width="10" height="10" rx="2.5" fill="#1B559F"/>
   
 </svg>

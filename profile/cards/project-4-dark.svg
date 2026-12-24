@@ -80,29 +80,29 @@
       }
     }
   ]]></style>
-  <rect x="0.5" y="0.5" width="629" height="215" rx="16" fill="#130A12" stroke="#2D1A2B" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="629" height="215" rx="16" fill="#0B0F15" stroke="#1F2A38" stroke-width="1"/>
   
-    <rect class="pa a0" x="24" y="46" width="7" height="14" rx="2" fill="#57164E"/><rect class="pa a1" x="24" y="68" width="7" height="14" rx="2" fill="#942A85"/><rect class="pa a2" x="24" y="90" width="7" height="14" rx="2" fill="#DB69CA"/><rect class="pa a3" x="24" y="112" width="7" height="14" rx="2" fill="#DB69CA"/><rect class="pa a4" x="24" y="134" width="7" height="14" rx="2" fill="#942A85"/><rect class="pa a5" x="24" y="156" width="7" height="14" rx="2" fill="#57164E"/>
+    <rect class="pa a0" x="24" y="46" width="7" height="14" rx="2" fill="#16355E"/><rect class="pa a1" x="24" y="68" width="7" height="14" rx="2" fill="#1B559F"/><rect class="pa a2" x="24" y="90" width="7" height="14" rx="2" fill="#2D7FF9"/><rect class="pa a3" x="24" y="112" width="7" height="14" rx="2" fill="#2D7FF9"/><rect class="pa a4" x="24" y="134" width="7" height="14" rx="2" fill="#1B559F"/><rect class="pa a5" x="24" y="156" width="7" height="14" rx="2" fill="#16355E"/>
     <g class="p-content">
-      <g transform="translate(50, 34)" fill="none" stroke="#DB69CA" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h11a2 2 0 0 1 2 2v14l-3.2-2.2H5a2 2 0 0 1-2-2v-9.8a2 2 0 0 1 2-2z"/><line x1="7" y1="8.5" x2="14" y2="8.5"/><line x1="7" y1="12" x2="11.5" y2="12"/></g>
-      <text x="82" y="52" font-size="20" font-weight="700" fill="#FCF7FB">More Builds</text>
-      <g class="arrow" transform="translate(576, 32)" fill="none" stroke="#B091AC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></g>
-      <line x1="50" y1="68" x2="596" y2="68" stroke="#2D1A2B" stroke-width="1"/>
-      <text x="50" y="102" font-size="14" font-weight="400" fill="#B091AC">Upcoming full-stack experiments and open-source work</text>
-      <text x="50" y="126" font-size="14" font-weight="400" fill="#B091AC">— edit profile/config.json to swap.</text>
-      <rect x="50" y="172" width="11" height="11" rx="3" fill="#A83B98"/>
-      <text x="68" y="182" font-size="12.5" font-weight="700" fill="#FCF7FB">TypeScript</text>
+      <g transform="translate(50, 34)" fill="none" stroke="#2D7FF9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h11a2 2 0 0 1 2 2v14l-3.2-2.2H5a2 2 0 0 1-2-2v-9.8a2 2 0 0 1 2-2z"/><line x1="7" y1="8.5" x2="14" y2="8.5"/><line x1="7" y1="12" x2="11.5" y2="12"/></g>
+      <text x="82" y="52" font-size="20" font-weight="700" fill="#EEF2F7">More Builds</text>
+      <g class="arrow" transform="translate(576, 32)" fill="none" stroke="#8394A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></g>
+      <line x1="50" y1="68" x2="596" y2="68" stroke="#1F2A38" stroke-width="1"/>
+      <text x="50" y="102" font-size="14" font-weight="400" fill="#8394A8">Upcoming full-stack experiments and open-source work</text>
+      <text x="50" y="126" font-size="14" font-weight="400" fill="#8394A8">— edit profile/config.json to swap.</text>
+      <rect x="50" y="172" width="11" height="11" rx="3" fill="#0C3170"/>
+      <text x="68" y="182" font-size="12.5" font-weight="700" fill="#EEF2F7">TypeScript</text>
       
-      <rect x="554.4" y="166" width="41.6" height="24" rx="6" fill="#231121" stroke="#2D1A2B" stroke-width="1"/>
-      <text x="575.2" y="182" font-size="11" font-weight="400" fill="#B091AC" text-anchor="middle">WIP</text>
+      <rect x="554.4" y="166" width="41.6" height="24" rx="6" fill="#151D28" stroke="#1F2A38" stroke-width="1"/>
+      <text x="575.2" y="182" font-size="11" font-weight="400" fill="#8394A8" text-anchor="middle">WIP</text>
     
       
-      <rect x="497.6" y="166" width="48.8" height="24" rx="6" fill="#231121" stroke="#2D1A2B" stroke-width="1"/>
-      <text x="522" y="182" font-size="11" font-weight="400" fill="#B091AC" text-anchor="middle">APIs</text>
+      <rect x="497.6" y="166" width="48.8" height="24" rx="6" fill="#151D28" stroke="#1F2A38" stroke-width="1"/>
+      <text x="522" y="182" font-size="11" font-weight="400" fill="#8394A8" text-anchor="middle">APIs</text>
     
       
-      <rect x="397.6" y="166" width="92" height="24" rx="6" fill="#231121" stroke="#2D1A2B" stroke-width="1"/>
-      <text x="443.6" y="182" font-size="11" font-weight="400" fill="#B091AC" text-anchor="middle">Full-Stack</text>
+      <rect x="397.6" y="166" width="92" height="24" rx="6" fill="#151D28" stroke="#1F2A38" stroke-width="1"/>
+      <text x="443.6" y="182" font-size="11" font-weight="400" fill="#8394A8" text-anchor="middle">Full-Stack</text>
     
     </g>
   

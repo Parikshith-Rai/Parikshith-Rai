@@ -17,26 +17,26 @@
   },
   "theme": {
     "light": {
-      "card": "#FCF7FB",
-      "border": "#EBDCF0",
-      "text": "#1E0B1C",
-      "secondary": "#7A5B76",
-      "squares": ["#F3E5F1", "#F0B9E8", "#E68AD9", "#DB69CA", "#9E2A8E"],
-      "portraitShades": ["#F7D8F3", "#F0B9E8", "#E899DD", "#DF7AD0", "#DB69CA", "#B741A6", "#8A1F7B"],
-      "langPalette": ["#8A1F7B", "#DB69CA", "#E68AD9", "#F0B9E8", "#B68DB0", "#DFCDD9"],
-      "streakHighlight": "#1E0B1C",
-      "badgeBg": "#F3E5F1"
+      "card": "#F4F6F9",
+      "border": "#D5DCE6",
+      "text": "#0B121B",
+      "secondary": "#516072",
+      "squares": ["#E2E8F0", "#A9C4E8", "#5B93D6", "#1D5EC4", "#0C3170"],
+      "portraitShades": ["#DAE6F5", "#B0CCF0", "#7BA8E0", "#4A84CE", "#1D5EC4", "#124292", "#092657"],
+      "langPalette": ["#092657", "#1D5EC4", "#4A84CE", "#8AB4E6", "#5E6E82", "#C9D3DF"],
+      "streakHighlight": "#0B121B",
+      "badgeBg": "#E8EDF3"
     },
     "dark": {
-      "card": "#130A12",
-      "border": "#2D1A2B",
-      "text": "#FCF7FB",
-      "secondary": "#B091AC",
-      "squares": ["#231121", "#57164E", "#942A85", "#DB69CA", "#FF9BF0"],
-      "portraitShades": ["#3A1034", "#57164E", "#751F69", "#942A85", "#B843A7", "#DB69CA", "#F49CE8"],
-      "langPalette": ["#FF9BF0", "#DB69CA", "#A83B98", "#751F69", "#B893B3", "#563D53"],
-      "streakHighlight": "#FCF7FB",
-      "badgeBg": "#231121"
+      "card": "#0B0F15",
+      "border": "#1F2A38",
+      "text": "#EEF2F7",
+      "secondary": "#8394A8",
+      "squares": ["#151D28", "#16355E", "#1B559F", "#2D7FF9", "#69B1FF"],
+      "portraitShades": ["#10233D", "#16355E", "#194885", "#1F5FB0", "#2D7FF9", "#529DFF", "#85BEFF"],
+      "langPalette": ["#69B1FF", "#2D7FF9", "#1B559F", "#16355E", "#7C8FA6", "#314155"],
+      "streakHighlight": "#EEF2F7",
+      "badgeBg": "#151D28"
     }
   },
   "about": [
@@ -128,13 +128,13 @@
     }
   ],
   "languageColors": {
-    "JavaScript": "#DB69CA",
-    "TypeScript": "#A83B98",
-    "CSS": "#EC96DF",
-    "HTML": "#F4BCEB",
-    "Python": "#7A206D",
-    "Shell": "#7A5B76",
-    "Other": "#C4A6C0"
+    "JavaScript": "#1D5EC4",
+    "TypeScript": "#0C3170",
+    "CSS": "#4A84CE",
+    "HTML": "#7BA8E0",
+    "Python": "#16355E",
+    "Shell": "#516072",
+    "Other": "#98A6B8"
   },
   "animation": {
     "cycleSeconds": 12
