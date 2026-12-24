@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="80" viewBox="0 0 1280 80" role="img" aria-label="Projects">
+  <title>Projects</title>
+  <desc>Projects section heading card.</desc>
+  <style><![CDATA[
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAW4ABAAAAAACrQAAAVfAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhx+BmA/U1RBVF4AdBEICohchxcLJAABNgIkA0QEIAWEPgcgDAcbsQgjEXZ7ckpC9s+EeCxot6MY0EnyFHnpYOt8YeZ06lXztFmgDZ4HOq33Z1LNFFo4hZxJjWRTplJu5fTO3TNQHOwEQP8XwjbuhIOFtX/s5+rexJpYVQ9pt7QYt58matkVTURSIKskSDtCF43WiJAKFubVbCEcgin465NCAH8AQEFFUBBMmBC80REE0FjPeqSiqqEDX0wAHg8AAmhkY0XhXG+edm6fJRCQcqPDrL0tI0AfMu0amsYXvFghHG8EEHwRIjcFbL5HgbWO8BoAwQTu7o1JscupeIEyb+eBena89JEpFlDAj8RQ5dQ6K/AoZu5R//1/geDfk2QzcskHy6DEKm+DGS8EwRcFCEcFolF2jY1vF2Biu3NaghBiWYk3KoIiwQAIoAKKmORUUB4ElHGf9IE8zg+HurBNapqJgbsEo2LCTDZORpjGxXZ2cY/HA0QZYgq79W96fvSmS13ifOc625lsQqIliAdBkEOwR7ZLiB3kSQgGwgEABUEpcYIVi4eeAGzQN64KXKsFBIUGNt3KlLBN/v6d80syt6zrMve6Nr+wXlte1g8vomiirXIvdB1eFtHmX8X9mnN+aUlk7l+mU7t8SZAN7sXycpS+sMBBDMQ4isR1iW7SREtCnXNyY3FuEfxVSa9scnYLnBege+mKbtPtm7UujQDhL1I1CTC5H9J10K3cC0ubsDh6xwECaL8sCiD2+kb9vJf06ldk7uHcrqXTmgTKEdr592vGBQ/ivi+nc3ER94IWML+aWU9RZDTFrdcf6NM3n3fZmguuWNdt3v8ezXH+5SvPvHS1PUD8ZUwfRhddcc4/LHOP6Icfwv3gP2xD9obGIVvn9XlZT+dnGPFWh2/VtnZb/4yzY699Iuj74p7K3CpLa1lm07UpGUmpn5LGOpiR02ecbc3p1e6DtX/biGJzRFvy84sqraXnlFaWF+VbCqIcim3bCLpf2/BM32X9QzPtFa21peHhsv9Sx9uOidDwstaamMb8ssrSs0sj8fwCo9xytqWVJMZAVnZf2cCd3UtWg5V7Lc6uHOfeVJRk/zrs8K3Y3hJnjTEslaUlRqWxwYv+tx3nTF7y8di9Xg9smrjk1//GrvTqmLjKtO/uawsri+wy39JGUtb+jOw+43Rrdi9ZrSTWa5xhZPe1GM1FhmE53VJEiwqtZGTvGVesfWLFesvmBkeDbXS6N8KxxiitKCywVFr6WFt+W2RQvaPHSE7MKYyO+nKpVm8JaKqpqutt6Ytt7q+92LH5/4TYrM9iIw9dXavbA1rqaxoGugYZr26qryy/oO2CCxwXvNv2bnlZ8dlt7LPFtOQeEzMYHHxkTPExXcUh+sh7lX9MQ3fMUOG+onM2bdpVX7KP8y+tO8l842D8I/E/3u64kiSxL8TEvRQb+1JczAsEig8BIIH4EPj/JaACb4lJDsn1nt01kY1LIYCSa/pp6LGZ/qDi33xV9UvgndevPr+++duv/vxXgSdJsasfgzcKAAJvmFuxc4j/b9oGIbGEfFocMRi6ndDv2MgcLj7kQRS0wFuct8Cz+6dAgBBOw5c78V7+dioKoDOPipj8gAf5sxcI63lXoBDIywKVYk4XmEhmVODFWhr43iQSqSDgz8pVpiU8EvQLp927YDSgDRczOJmllu04mWbuxJBtZGJsfHvdyHbrVufE7LZG16wrpW1kbMe0k8fpGtmKmfguc2ZqZkYG7jLbesyjwM4qqrMWbT4+mn3D4XLXEXu2XhE5qi09j5g7PmBkjiMf1LLVNTkyhB5k7Ng+7toqZYtf8qLtR2wrTEsbm+BW7xhMHXr2jdI22GzadX9RggrgGckESSrvFd00) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAPcABAAAAAAB9AAAAOCAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwAVBEICoRog3oLFAABNgIkAxQEIAWEJgcgDAcbOAbIngPuahibmVjkhhVju5MWy43i8RC/37czc9+aeNuMSSP9RFRPa3UbIUEJ5qXikUSDZP+/Xv3NinoZwatkpOx8gPU/PWuytEqxUv+X+TfufwBf2P9zNh1dNp3v48RnPDuOU3dzL++2gLoJo8CiAEcBTqzDEs05y9zaY7J7tugRUZIpl44YvupdoBWQQmgUAs1GdcCOHNNaoUQF/wWBZvOG5DWG1l1ZoBJQBcy5Kmt5CerI/aMCTuvlOGsuhCBpYuzwA08dAvDIYdby/99jyp+YmATs4btnIOfzJSYVCqFRolceZuXdPx+iMODinYUYVi30KlCEjE6AQELU52uQNZA/QaKgV75ArwIHgFaNUuUwGTUj63/JSAPzMHfZeaedKlgegntcB2gC3UAL3uE3oEIp5NpLiMnWuu6qyqaOppXGhf2nT7H8vWfPyvc9eQLNew/L9t6H3H1Qvu8RVr77+HF5YZtW0EmElZe7/OZoq2pzOvVkDXtlysEsLPKpKCvL8opf3LKHU6WrzC2CU9lXvvlJnt2g29XCxpq2SGO3YfcDzTbqnssLm6NNc7XRJL+AM+fFfAkzEMLlChJnBSQbcQKhFSRAOYRItFHEWiBxcH48E+dcaYm1POXEobL5+u7a0AbGGxrtNePQSWo4P7y7Gsab5OdwulJi+jypExdCJECIfyKO6IiP0xCi4XwkB93H36oYg7MslXCJKEOVa9mTw78g/DOeA+3H96oIjTMvVirjTw+j/Rt7XX2HI7TzCL9Ai8Bkk+bqLNtbtWFNOMekX58YPLrG0mRr9KZNfIaHnJVH1sXAszWeQrO+saHtEXuzvdGTsvA5/iiCr+RV6j91lQSAQG5W51dZTYFq7q/G/PIDPj08egTw6eX9X3+4utNTPgn1EgR/3staA3/XBhj7RJE1bkpOXZR0tFimYGjyQKPH6vnrikSLfUVUTXjt+wlh1C1IjV5DsWknVObNQ51hcrrerD5G0Kof6jV6DR1aNX9HncpwRlLcggQVyoKYsCUOhLCgEIoagSKWsSAsIUsnKSFpklhSzDI7QkZWWFJCjzlT5sya7XR7gPZMszoH+4txPpT35f0nJZJS1sjMIgQzZ7a8h/WGEKsEvMUoIymCsITSQ2QFJSQpQxkjnrzoKXkntmnTgsIoISsWTVmSFDeNdadnLEflM27/MweE0edhxwoGAA==) format('woff2');
+    }
+    svg {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      shape-rendering: geometricPrecision;
+    }
+    text {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    
+      @keyframes m0 {
+        0%, 2% { opacity: 0.15; }
+        5%, 88% { opacity: 1; }
+        92%, 100% { opacity: 0.15; }
+      }
+      .m0 { opacity: 1; animation: m0 11s ease-in-out infinite; }
+    
+      @keyframes m1 {
+        0%, 3.4% { opacity: 0.15; }
+        6.4%, 88.6% { opacity: 1; }
+        92.6%, 100% { opacity: 0.15; }
+      }
+      .m1 { opacity: 1; animation: m1 11s ease-in-out infinite; }
+    
+      @keyframes m2 {
+        0%, 4.8% { opacity: 0.15; }
+        7.8%, 89.2% { opacity: 1; }
+        93.2%, 100% { opacity: 0.15; }
+      }
+      .m2 { opacity: 1; animation: m2 11s ease-in-out infinite; }
+    
+      @keyframes m3 {
+        0%, 6.2% { opacity: 0.15; }
+        9.2%, 89.8% { opacity: 1; }
+        93.8%, 100% { opacity: 0.15; }
+      }
+      .m3 { opacity: 1; animation: m3 11s ease-in-out infinite; }
+    
+      @keyframes m4 {
+        0%, 7.6% { opacity: 0.15; }
+        10.6%, 90.4% { opacity: 1; }
+        94.4%, 100% { opacity: 0.15; }
+      }
+      .m4 { opacity: 1; animation: m4 11s ease-in-out infinite; }
+    
+      @keyframes m5 {
+        0%, 9% { opacity: 0.15; }
+        12%, 91% { opacity: 1; }
+        95%, 100% { opacity: 0.15; }
+      }
+      .m5 { opacity: 1; animation: m5 11s ease-in-out infinite; }
+    
+      @keyframes m6 {
+        0%, 10.4% { opacity: 0.15; }
+        13.4%, 91.6% { opacity: 1; }
+        95.6%, 100% { opacity: 0.15; }
+      }
+      .m6 { opacity: 1; animation: m6 11s ease-in-out infinite; }
+    
+      @keyframes m7 {
+        0%, 11.8% { opacity: 0.15; }
+        14.8%, 92.2% { opacity: 1; }
+        96.2%, 100% { opacity: 0.15; }
+      }
+      .m7 { opacity: 1; animation: m7 11s ease-in-out infinite; }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  ]]></style>
+  <rect x="0.5" y="0.5" width="1279" height="79" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+  
+    <rect x="44" y="32" width="14" height="14" rx="3.5" fill="#E1141A"/>
+    <rect x="62" y="32" width="14" height="14" rx="3.5" fill="#F08A80"/>
+    <rect x="80" y="32" width="14" height="14" rx="3.5" fill="#F7C6BF"/>
+    <text x="108" y="45" font-size="16" font-weight="700" fill="#1E0B0C" letter-spacing="0.06em">PROJECTS</text>
+    <text x="218" y="44" font-size="13" font-weight="400" fill="#7A5E5A">selected work · 4 cards</text>
+    <rect class="mh m0" x="1124" y="34" width="10" height="10" rx="2.5" fill="#F1E2DD"/><rect class="mh m1" x="1138" y="34" width="10" height="10" rx="2.5" fill="#F7C6BF"/><rect class="mh m2" x="1152" y="34" width="10" height="10" rx="2.5" fill="#F08A80"/><rect class="mh m3" x="1166" y="34" width="10" height="10" rx="2.5" fill="#E1141A"/><rect class="mh m4" x="1180" y="34" width="10" height="10" rx="2.5" fill="#9A0B10"/><rect class="mh m5" x="1194" y="34" width="10" height="10" rx="2.5" fill="#F1E2DD"/><rect class="mh m6" x="1208" y="34" width="10" height="10" rx="2.5" fill="#F7C6BF"/><rect class="mh m7" x="1222" y="34" width="10" height="10" rx="2.5" fill="#F08A80"/>
+  
+</svg>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="216" viewBox="0 0 630 216" role="img" aria-label="Dayflow Live — CSS">
+  <title>Dayflow Live — CSS</title>
+  <desc>Deployed web interface for Dayflow HRMS with HR admin and employee dashboards.</desc>
+  <style><![CDATA[
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAV8ABAAAAAACoQAAAUhAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVEwAgQQRCAqIYIZ6CyYAATYCJANIBCAFhCYHIAwHG2AIUZRRTivZzwSbTr8Ci9BywokXsc1sWdFmRImSkRUfqI+Cp1j7vd27f19cIDIkzZJIVgohkq1CEu9mJahGhmjNjq97nZd4X8y2H9QG4PZnN4JPNU7myTj1cqsJyNtvdZ0HFA3DzrsuSYNRHMwDTySwGAe6/geAh23Uoelt0sEyXjp4MMa1XGo5SiuWUKsWoC8iD9oLdX/7gHwBe0B6g9w9An2BWw1LG4gADwBQJmERDg7CxUP4+AkBLhkJ0EZmF4MfE/D/PwABLh3sPHqaKYXq64AIkrMwK8X7wkwD+0npdLeBHxAOE8DRtijJLzbjsMcJNuirwwAMxEfLBfLQB6BwcgzFif0rAEsKhrufv/cwHiXtBdD38gk06T1Q4L1BW0GEksrA09jUh4BfM9ciPyLCi0FoCJjQy5BBT0AzgFZoCRrLtD0JIKVxQAL15C8rcMpWhMJo1qbToOEmKHC08mnOwCnunn2b1ixbdM0zb85sAiIXtv/5AYQAUEmvkR1AfiABiIyk6jvloCJO31v/OAEyeVxWW9adckVc/pDPm/d5XkOtfPyIPKc/fcKrHz6Aa/otsfIadOoNXn2H8NT799i7kWqWIEobqGc3JXTmFQhYaQee+qAXph+pS0shNEuwROh9DhMPVSUfPoCQKFlpb2KMpl8qyRhiyH1ACUQIpt6Xrn5CiFi5A1Mv9iJAjAA4RO5ZPBZSVehY3ZRhTwLhhfwg5c8CRMwDo5ZWoAeGQNiZ78Fr6i7GMJtzH9XS1XdoGefC+9biin0XYw+ciK/C1QXyAZ98yZericr9H+P2vo8pLynru3lT68o9NH0fr96FqTsSf7JJqa23mx3aOnoymcYodXWOCSWtUPQrLIoB6V9kFBM2HcUo4fj6JbNNY6DJUJeBadNmVvVUq/+oQpV/1NXQ+HWcUfeByD+rXaavDhoXWeVa9cN21unhoqiSyOruArOmipGRLaNtUDUu6FLIavjsuZbS6NLIqq4is6G2VQHVv4SqyC5oLXMvS7hGEa8od8QvZ7iqju5rKO0fro/QmyrSUmtUdpXAscj+VuFkg9CfbFRp620rNsnOGOliCp/QXcTRj2j4xtbRQHKkONyZpKtWq8d1kT8EXgzt6d5TlF5Xknes43DM03jBu+53Q5Dd88Bxpjv5yvkemFLnC0T5qusXukXcpB1Jp7tB4EcyDxNbsnPKUEpzsW2Z0LE2ee29l1S0XNavWlIOwPcrrKmmnPVguf3/GJM7eZkFdxGrSZRv9HFFsf1dRkU+Jafv5k+yo/1IgTS/oYQ1LSk0+DtZLD9nlqwQTl3OfvPcd5mOGQi2Kp3+eQN1MXN+X7RNs0XYKxb3avK30YQ/sATH/FhYAoNAZyNkPgUBXcyb28PxuuCub4dhvAE8nG/sJw+/P/34afzP65jnO8KiAARfVExzj+gvuAUgTjMUh6HSRzqy0AgdtCCh1s9GPEhwEAH2XwLgHgEh2xx2WFs8zqDAbZJBeidw4jWXiYwnMuVwIjN0WpCZauplNimk1FKxQ0fAIyazcDiR+fFwbWYAAgzp1I7SIUMfSptmbmVozRo16ZOJ1seuB6VZh145OnXoJGLXqU2DUrQevZpbfyuFnJicjAyMpsiClOmx1CDv2s6woTdefvlJh05dhvVcxXmwoNTPpyiugV7hgPl8PXK7Bc2NNm369UGsU88ohmvJfJ+u0qCehESj5t7f67ebmFundpIN1pVcsczjyTHunyYHiM6D8D8/cwYA) format('woff2');
+    }
+    svg {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      shape-rendering: geometricPrecision;
+    }
+    text {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    
+    .p-content { opacity: 1; animation: pShow 12.1s ease-out infinite; }
+    @keyframes pShow {
+      0%, 5% { opacity: 0; transform: translateY(6px); }
+      15%, 88% { opacity: 1; transform: translateY(0); }
+      95%, 100% { opacity: 0; }
+    }
+    
+        @keyframes pa0 {
+          0%, 2% { opacity: 0.12; transform: scaleY(0.4); }
+          5.5%, 88% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a0 { opacity: 1; transform-origin: 27px 53px; animation: pa0 12.1s ease-out infinite; }
+      
+        @keyframes pa1 {
+          0%, 4% { opacity: 0.12; transform: scaleY(0.4); }
+          7.5%, 88.8% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a1 { opacity: 1; transform-origin: 27px 75px; animation: pa1 12.1s ease-out infinite; }
+      
+        @keyframes pa2 {
+          0%, 6% { opacity: 0.12; transform: scaleY(0.4); }
+          9.5%, 89.6% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a2 { opacity: 1; transform-origin: 27px 97px; animation: pa2 12.1s ease-out infinite; }
+      
+        @keyframes pa3 {
+          0%, 8% { opacity: 0.12; transform: scaleY(0.4); }
+          11.5%, 90.4% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a3 { opacity: 1; transform-origin: 27px 119px; animation: pa3 12.1s ease-out infinite; }
+      
+        @keyframes pa4 {
+          0%, 10% { opacity: 0.12; transform: scaleY(0.4); }
+          13.5%, 91.2% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a4 { opacity: 1; transform-origin: 27px 141px; animation: pa4 12.1s ease-out infinite; }
+      
+        @keyframes pa5 {
+          0%, 12% { opacity: 0.12; transform: scaleY(0.4); }
+          15.5%, 92% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a5 { opacity: 1; transform-origin: 27px 163px; animation: pa5 12.1s ease-out infinite; }
+      
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  ]]></style>
+  <rect x="0.5" y="0.5" width="629" height="215" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
+  
+    <rect class="pa a0" x="24" y="46" width="7" height="14" rx="2" fill="#5A0D12"/><rect class="pa a1" x="24" y="68" width="7" height="14" rx="2" fill="#9A1218"/><rect class="pa a2" x="24" y="90" width="7" height="14" rx="2" fill="#E1141A"/><rect class="pa a3" x="24" y="112" width="7" height="14" rx="2" fill="#E1141A"/><rect class="pa a4" x="24" y="134" width="7" height="14" rx="2" fill="#9A1218"/><rect class="pa a5" x="24" y="156" width="7" height="14" rx="2" fill="#5A0D12"/>
+    <g class="p-content">
+      <g transform="translate(50, 34)" fill="none" stroke="#E1141A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h11a2 2 0 0 1 2 2v14l-3.2-2.2H5a2 2 0 0 1-2-2v-9.8a2 2 0 0 1 2-2z"/><line x1="7" y1="8.5" x2="14" y2="8.5"/><line x1="7" y1="12" x2="11.5" y2="12"/></g>
+      <text x="82" y="52" font-size="20" font-weight="700" fill="#FBF3EC">Dayflow Live</text>
+      <g class="arrow" transform="translate(576, 32)" fill="none" stroke="#A98F8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></g>
+      <line x1="50" y1="68" x2="596" y2="68" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="50" y="102" font-size="14" font-weight="400" fill="#A98F8B">Deployed web interface for Dayflow HRMS with HR</text>
+      <text x="50" y="126" font-size="14" font-weight="400" fill="#A98F8B">admin and employee dashboards.</text>
+      <rect x="50" y="172" width="11" height="11" rx="3" fill="#E8645E"/>
+      <text x="68" y="182" font-size="12.5" font-weight="700" fill="#FBF3EC">CSS</text>
+      
+      <rect x="547.2" y="166" width="48.8" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="571.6" y="182" font-size="11" font-weight="400" fill="#A98F8B" text-anchor="middle">HRMS</text>
+    
+      
+      <rect x="461.6" y="166" width="77.6" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="500.4" y="182" font-size="11" font-weight="400" fill="#A98F8B" text-anchor="middle">Tailwind</text>
+    
+      
+      <rect x="390.4" y="166" width="63.2" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="422" y="182" font-size="11" font-weight="400" fill="#A98F8B" text-anchor="middle">Vercel</text>
+    
+    </g>
+  
+</svg>

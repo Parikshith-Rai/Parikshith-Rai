@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="88" viewBox="0 0 300 88" role="img" aria-label="Repos">
+  <title>Repos</title>
+  <desc>Link button for Repos.</desc>
+  <style><![CDATA[
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAPoABAAAAAAB2gAAAONAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwATBEICoQMg08LDgABNgIkAw4EIAWEJgcgDAcbBQZRFPEg+6LAbjg2RIKq2nCEGmhc/fG9T18xb8DIENrmiXudSzwU+/3+7F5BVEJkmE6C9tJLdEKikmlWLTTz1LXT9f8jnXpvsxQCkkMsA6DiKMQ0J8WxE42diTem/i+DbYwwvFVsQaRJeHC/nqyULiUE1hU4/udyemOKzY83Ess4Gps67GNzP29bQAEGNhb14jYvoANKtAhzzdzaY6pBPRZ9EgVh4xijhp8+zxwi0AkIoRJCIATaTYqA1kamA54S/gOBdsuSMJR3/Y4a6AIvQLaV2cxnFbnbMsBG2R2b8qIKJG3YPexdbwCnGvrr9x84zoiMWejk5cnlfIXZqM5tlRjEwCLG9rYMIGw9qgP1CINYCiGjFyCQEHU+k02QnyBRYBBTYDp4FWjXKqUGWo/+D53qnvn/zJFD+9ExBPC6HlCDTrThDB+AEpDnIyPszQ/D/LxCvDJxNr6+T2EHIjNmwRhMfH3QbGMYtfbsGUKz/1wq8ICZai0Rjj95Yt2nrSUw6skZPDEYw5LrTOnZOOAps8E0G1s7lIrpwQr4HaQo/FTwBkezJjCMMYT7sqTHzhRrY5gRQv/Cu2OyVx/FbUSpq0Yk6ny2k78xFWuO22kjbuYX3CLaIKONbCaKXNVr1UWuZoKsbxpudmuTS8YK08raxz3JMZ1/XVSxTSCYLA58gyC9lWwqkBM1KzXkvZEU0iRWrxK03ZE3HbBC0Hm5g8RKwRDIbrwaa42482vorVp3r+uwKsOhzi+q2/5N7Z1I5hw1BuYYC9YKjDnZpvy1fBMEtVbakwvI6MnQn0kZWY+jI2fOa/l2D6NYIm/W0Um2TjWzbjLxenxSeldURJie5FOeNplU1WFqAwAAQADAELDE96iPTu+y/61M5icA8PrRpTMAgNevHvz5KhOdVuYXkVBLEHxgO5uK8M93AoQ/K7LJQoZEkquFUNvT6loNnldIdNhViLINz147hEl3IbV6hsKKJSgtc0FlHKnVFsXpgk7DUGv1DD06tf9GvTA0dOtE6SI2gNKhlZsRrVWzFgMkaANq9KG06tJPrluXbplqdOvQyIDWp1+rbl1i5MmSJ1euMR5T+ZgIumKlJGqUPhim4f07a3XrMapvFV8wlONKiqGbCHqUgKjSV8ttaG7rAdUGDWjRrU+/GCk8cUAPfVOJbNmatRrQYlCDLG7dOmXTuNkrplMxsWf/kweE1vuw+HIAAA==) format('woff2');
+    }
+    svg {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      shape-rendering: geometricPrecision;
+    }
+    text {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    
+    .lb { opacity: 1; animation: lbShow 11.85s ease-out infinite; }
+    @keyframes lbShow {
+      0%, 6.8% { opacity: 0; transform: translateY(4px); }
+      16.8%, 88% { opacity: 1; transform: translateY(0); }
+      95%, 100% { opacity: 0; }
+    }
+    
+      @keyframes lk0 {
+        0%, 2% { opacity: 0.15; }
+        8%, 88% { opacity: 1; }
+        95%, 100% { opacity: 0.15; }
+      }
+      .l0 { opacity: 1; animation: lk0 11.85s ease-in-out infinite; }
+      @keyframes lk1 {
+        0%, 4.5% { opacity: 0.15; }
+        10.5%, 88% { opacity: 1; }
+        95%, 100% { opacity: 0.15; }
+      }
+      .l1 { opacity: 1; animation: lk1 11.85s ease-in-out infinite; }
+      @keyframes lk2 {
+        0%, 7% { opacity: 0.15; }
+        13%, 88% { opacity: 1; }
+        95%, 100% { opacity: 0.15; }
+      }
+      .l2 { opacity: 1; animation: lk2 11.85s ease-in-out infinite; }
+      @keyframes lk3 {
+        0%, 9.5% { opacity: 0.15; }
+        15.5%, 88% { opacity: 1; }
+        95%, 100% { opacity: 0.15; }
+      }
+      .l3 { opacity: 1; animation: lk3 11.85s ease-in-out infinite; }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  ]]></style>
+  <rect x="0.5" y="0.5" width="299" height="87" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+  
+    <rect class="lk l0" x="242" y="14" width="7" height="7" rx="2" fill="#F7C6BF"/>
+    <rect class="lk l1" x="252" y="14" width="7" height="7" rx="2" fill="#F7C6BF"/>
+    <rect class="lk l2" x="262" y="14" width="7" height="7" rx="2" fill="#F08A80"/>
+    <rect class="lk l3" x="272" y="14" width="7" height="7" rx="2" fill="#E1141A"/>
+    <g class="lb">
+      <rect x="20" y="20" width="48" height="48" rx="12" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <g transform="translate(32, 32) scale(1)"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z" fill="#E1141A"/></g>
+      <text x="84" y="51" font-size="18" font-weight="700" fill="#1E0B0C">Repos</text>
+      <g transform="translate(262, 42)" fill="none" stroke="#7A5E5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13 13 5"/><path d="M7 5h6v6"/></g>
+    </g>
+  
+</svg>

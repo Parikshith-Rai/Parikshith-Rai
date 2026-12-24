@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="216" viewBox="0 0 630 216" role="img" aria-label="More Builds — TypeScript">
+  <title>More Builds — TypeScript</title>
+  <desc>Upcoming full-stack experiments and open-source work — edit profile/config.json to swap.</desc>
+  <style><![CDATA[
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    svg {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      shape-rendering: geometricPrecision;
+    }
+    text {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    
+    .p-content { opacity: 1; animation: pShow 12.65s ease-out infinite; }
+    @keyframes pShow {
+      0%, 6.5% { opacity: 0; transform: translateY(6px); }
+      16.5%, 88% { opacity: 1; transform: translateY(0); }
+      95%, 100% { opacity: 0; }
+    }
+    
+        @keyframes pa0 {
+          0%, 2% { opacity: 0.12; transform: scaleY(0.4); }
+          5.5%, 88% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a0 { opacity: 1; transform-origin: 27px 53px; animation: pa0 12.65s ease-out infinite; }
+      
+        @keyframes pa1 {
+          0%, 4% { opacity: 0.12; transform: scaleY(0.4); }
+          7.5%, 88.8% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a1 { opacity: 1; transform-origin: 27px 75px; animation: pa1 12.65s ease-out infinite; }
+      
+        @keyframes pa2 {
+          0%, 6% { opacity: 0.12; transform: scaleY(0.4); }
+          9.5%, 89.6% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a2 { opacity: 1; transform-origin: 27px 97px; animation: pa2 12.65s ease-out infinite; }
+      
+        @keyframes pa3 {
+          0%, 8% { opacity: 0.12; transform: scaleY(0.4); }
+          11.5%, 90.4% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a3 { opacity: 1; transform-origin: 27px 119px; animation: pa3 12.65s ease-out infinite; }
+      
+        @keyframes pa4 {
+          0%, 10% { opacity: 0.12; transform: scaleY(0.4); }
+          13.5%, 91.2% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a4 { opacity: 1; transform-origin: 27px 141px; animation: pa4 12.65s ease-out infinite; }
+      
+        @keyframes pa5 {
+          0%, 12% { opacity: 0.12; transform: scaleY(0.4); }
+          15.5%, 92% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a5 { opacity: 1; transform-origin: 27px 163px; animation: pa5 12.65s ease-out infinite; }
+      
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  ]]></style>
+  <rect x="0.5" y="0.5" width="629" height="215" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
+  
+    <rect class="pa a0" x="24" y="46" width="7" height="14" rx="2" fill="#5A0D12"/><rect class="pa a1" x="24" y="68" width="7" height="14" rx="2" fill="#9A1218"/><rect class="pa a2" x="24" y="90" width="7" height="14" rx="2" fill="#E1141A"/><rect class="pa a3" x="24" y="112" width="7" height="14" rx="2" fill="#E1141A"/><rect class="pa a4" x="24" y="134" width="7" height="14" rx="2" fill="#9A1218"/><rect class="pa a5" x="24" y="156" width="7" height="14" rx="2" fill="#5A0D12"/>
+    <g class="p-content">
+      <g transform="translate(50, 34)" fill="none" stroke="#E1141A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h11a2 2 0 0 1 2 2v14l-3.2-2.2H5a2 2 0 0 1-2-2v-9.8a2 2 0 0 1 2-2z"/><line x1="7" y1="8.5" x2="14" y2="8.5"/><line x1="7" y1="12" x2="11.5" y2="12"/></g>
+      <text x="82" y="52" font-size="20" font-weight="700" fill="#FBF3EC">More Builds</text>
+      <g class="arrow" transform="translate(576, 32)" fill="none" stroke="#A98F8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></g>
+      <line x1="50" y1="68" x2="596" y2="68" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="50" y="102" font-size="14" font-weight="400" fill="#A98F8B">Upcoming full-stack experiments and open-source work</text>
+      <text x="50" y="126" font-size="14" font-weight="400" fill="#A98F8B">— edit profile/config.json to swap.</text>
+      <rect x="50" y="172" width="11" height="11" rx="3" fill="#B81E24"/>
+      <text x="68" y="182" font-size="12.5" font-weight="700" fill="#FBF3EC">TypeScript</text>
+      
+      <rect x="554.4" y="166" width="41.6" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="575.2" y="182" font-size="11" font-weight="400" fill="#A98F8B" text-anchor="middle">WIP</text>
+    
+      
+      <rect x="497.6" y="166" width="48.8" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="522" y="182" font-size="11" font-weight="400" fill="#A98F8B" text-anchor="middle">APIs</text>
+    
+      
+      <rect x="397.6" y="166" width="92" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="443.6" y="182" font-size="11" font-weight="400" fill="#A98F8B" text-anchor="middle">Full-Stack</text>
+    
+    </g>
+  
+</svg>

@@ -1,0 +1,140 @@
+{
+  "username": "Parikshith-Rai",
+  "displayName": "Parikshith",
+  "role": "Full-Stack Developer · MERN & Web Apps",
+  "location": "Bangalore, India",
+  "photo": {
+    "path": "profile/avatar.png",
+    "gridSize": 40,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "size": 1,
+      "autoFaceFocus": true
+    },
+    "backgroundThreshold": 0.9,
+    "backgroundMode": "auto"
+  },
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portraitShades": ["#F9DDD8", "#F6BFB7", "#F29C92", "#EA6E67", "#E1141A", "#BE0F15", "#86080D"],
+      "streakHighlight": "#1E0B0C",
+      "badgeBg": "#F1E2DD"
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portraitShades": ["#3B0B0E", "#5A0D12", "#7E1016", "#A61218", "#D0141A", "#EE393E", "#FF7679"],
+      "streakHighlight": "#FBF3EC",
+      "badgeBg": "#24100F"
+    }
+  },
+  "about": [
+    {
+      "message": "feat: build animated square-grid profile cards",
+      "date": "2026-12"
+    },
+    {
+      "message": "chore: level up backend architecture & system design",
+      "date": "2026-12"
+    },
+    {
+      "message": "ship: Dayflow HRMS for Odoo Hackathon on Vercel",
+      "date": "2026-08"
+    },
+    {
+      "message": "init: started shipping web apps and full-stack tools",
+      "date": "2024-01"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "React", "icon": "react" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Mongoose", "icon": "mongoose" },
+    { "name": "JWT", "icon": "jsonwebtokens" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Vercel", "icon": "vercel" }
+  ],
+  "projects": [
+    {
+      "name": "Odoo-Hackathon",
+      "url": "https://github.com/Parikshith-Rai/Odoo-Hackathon",
+      "description": "Dayflow HRMS for employee records, attendance, leave, and payroll with role-based access.",
+      "language": "JavaScript",
+      "tags": ["React", "Express", "MongoDB"]
+    },
+    {
+      "name": "Parikshith-Rai",
+      "url": "https://github.com/Parikshith-Rai/Parikshith-Rai",
+      "description": "Self-updating GitHub profile README built as animated square-grid SVG cards in Node.js.",
+      "language": "JavaScript",
+      "tags": ["SVG", "Node.js", "Actions"]
+    },
+    {
+      "name": "Dayflow Live",
+      "url": "https://odoo-hackathon-seven-puce.vercel.app/",
+      "description": "Deployed web interface for Dayflow HRMS with HR admin and employee dashboards.",
+      "language": "CSS",
+      "tags": ["Vercel", "Tailwind", "HRMS"]
+    },
+    {
+      "name": "More Builds",
+      "url": "https://github.com/Parikshith-Rai?tab=repositories",
+      "description": "Upcoming full-stack experiments and open-source work — edit profile/config.json to swap.",
+      "language": "TypeScript",
+      "tags": ["Full-Stack", "APIs", "WIP"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Parikshith-Rai",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/parikshith-rai-a91aa0386",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Dayflow",
+      "url": "https://odoo-hackathon-seven-puce.vercel.app/",
+      "icon": "vercel"
+    },
+    {
+      "label": "Repos",
+      "url": "https://github.com/Parikshith-Rai?tab=repositories",
+      "icon": "git"
+    }
+  ],
+  "languageColors": {
+    "JavaScript": "#E1141A",
+    "TypeScript": "#B81E24",
+    "CSS": "#E8645E",
+    "HTML": "#F09B93",
+    "Python": "#8C0E13",
+    "Shell": "#7A5E5A",
+    "Other": "#C8A9A4"
+  },
+  "animation": {
+    "cycleSeconds": 12
+  }
+}

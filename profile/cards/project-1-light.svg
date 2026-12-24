@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="216" viewBox="0 0 630 216" role="img" aria-label="Odoo-Hackathon — JavaScript">
+  <title>Odoo-Hackathon — JavaScript</title>
+  <desc>Dayflow HRMS for employee records, attendance, leave, and payroll with role-based access.</desc>
+  <style><![CDATA[
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    svg {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      shape-rendering: geometricPrecision;
+    }
+    text {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    
+    .p-content { opacity: 1; animation: pShow 11s ease-out infinite; }
+    @keyframes pShow {
+      0%, 2% { opacity: 0; transform: translateY(6px); }
+      12%, 88% { opacity: 1; transform: translateY(0); }
+      95%, 100% { opacity: 0; }
+    }
+    
+        @keyframes pa0 {
+          0%, 2% { opacity: 0.12; transform: scaleY(0.4); }
+          5.5%, 88% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a0 { opacity: 1; transform-origin: 27px 53px; animation: pa0 11s ease-out infinite; }
+      
+        @keyframes pa1 {
+          0%, 4% { opacity: 0.12; transform: scaleY(0.4); }
+          7.5%, 88.8% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a1 { opacity: 1; transform-origin: 27px 75px; animation: pa1 11s ease-out infinite; }
+      
+        @keyframes pa2 {
+          0%, 6% { opacity: 0.12; transform: scaleY(0.4); }
+          9.5%, 89.6% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a2 { opacity: 1; transform-origin: 27px 97px; animation: pa2 11s ease-out infinite; }
+      
+        @keyframes pa3 {
+          0%, 8% { opacity: 0.12; transform: scaleY(0.4); }
+          11.5%, 90.4% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a3 { opacity: 1; transform-origin: 27px 119px; animation: pa3 11s ease-out infinite; }
+      
+        @keyframes pa4 {
+          0%, 10% { opacity: 0.12; transform: scaleY(0.4); }
+          13.5%, 91.2% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a4 { opacity: 1; transform-origin: 27px 141px; animation: pa4 11s ease-out infinite; }
+      
+        @keyframes pa5 {
+          0%, 12% { opacity: 0.12; transform: scaleY(0.4); }
+          15.5%, 92% { opacity: 1; transform: scaleY(1); }
+          96%, 100% { opacity: 0.12; }
+        }
+        .a5 { opacity: 1; transform-origin: 27px 163px; animation: pa5 11s ease-out infinite; }
+      
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  ]]></style>
+  <rect x="0.5" y="0.5" width="629" height="215" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+  
+    <rect class="pa a0" x="24" y="46" width="7" height="14" rx="2" fill="#F7C6BF"/><rect class="pa a1" x="24" y="68" width="7" height="14" rx="2" fill="#F08A80"/><rect class="pa a2" x="24" y="90" width="7" height="14" rx="2" fill="#E1141A"/><rect class="pa a3" x="24" y="112" width="7" height="14" rx="2" fill="#E1141A"/><rect class="pa a4" x="24" y="134" width="7" height="14" rx="2" fill="#F08A80"/><rect class="pa a5" x="24" y="156" width="7" height="14" rx="2" fill="#F7C6BF"/>
+    <g class="p-content">
+      <g transform="translate(50, 34)" fill="none" stroke="#E1141A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h11a2 2 0 0 1 2 2v14l-3.2-2.2H5a2 2 0 0 1-2-2v-9.8a2 2 0 0 1 2-2z"/><line x1="7" y1="8.5" x2="14" y2="8.5"/><line x1="7" y1="12" x2="11.5" y2="12"/></g>
+      <text x="82" y="52" font-size="20" font-weight="700" fill="#1E0B0C">Odoo-Hackathon</text>
+      <g class="arrow" transform="translate(576, 32)" fill="none" stroke="#7A5E5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></g>
+      <line x1="50" y1="68" x2="596" y2="68" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="50" y="102" font-size="14" font-weight="400" fill="#7A5E5A">Dayflow HRMS for employee records, attendance,</text>
+      <text x="50" y="126" font-size="14" font-weight="400" fill="#7A5E5A">leave, and payroll with role-based access.</text>
+      <rect x="50" y="172" width="11" height="11" rx="3" fill="#E1141A"/>
+      <text x="68" y="182" font-size="12.5" font-weight="700" fill="#1E0B0C">JavaScript</text>
+      
+      <rect x="525.6" y="166" width="70.4" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="560.8" y="182" font-size="11" font-weight="400" fill="#7A5E5A" text-anchor="middle">MongoDB</text>
+    
+      
+      <rect x="447.2" y="166" width="70.4" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="482.4" y="182" font-size="11" font-weight="400" fill="#7A5E5A" text-anchor="middle">Express</text>
+    
+      
+      <rect x="383.2" y="166" width="56" height="24" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="411.2" y="182" font-size="11" font-weight="400" fill="#7A5E5A" text-anchor="middle">React</text>
+    
+    </g>
+  
+</svg>
