@@ -71,54 +71,54 @@
       }
     }
   ]]></style>
-  <rect x="0.5" y="0.5" width="1279" height="347" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1279" height="347" rx="16" fill="#FCF7FB" stroke="#EBDCF0" stroke-width="1"/>
   
     
-    <rect x="44" y="35" width="8" height="8" rx="2" fill="#E1141A"/>
-    <rect x="55" y="35" width="8" height="8" rx="2" fill="#F08A80"/>
-    <rect x="66" y="35" width="8" height="8" rx="2" fill="#F7C6BF"/>
-  <text x="84" y="44" font-size="13" font-weight="700" fill="#1E0B0C" letter-spacing="0.06em">GIT LOG --GRAPH</text><text x="1236" y="44" font-size="12" font-weight="400" fill="#7A5E5A" text-anchor="end">main · 4 entries</text>
-    <line x1="44" y1="62" x2="1236" y2="62" stroke="#EAD3CC" stroke-width="1"/>
-    <line class="branch-line" x1="62" y1="106" x2="62" y2="268" stroke="#F08A80" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="44" y="35" width="8" height="8" rx="2" fill="#DB69CA"/>
+    <rect x="55" y="35" width="8" height="8" rx="2" fill="#E68AD9"/>
+    <rect x="66" y="35" width="8" height="8" rx="2" fill="#F0B9E8"/>
+  <text x="84" y="44" font-size="13" font-weight="700" fill="#1E0B1C" letter-spacing="0.06em">GIT LOG --GRAPH</text><text x="1236" y="44" font-size="12" font-weight="400" fill="#7A5B76" text-anchor="end">main · 4 entries</text>
+    <line x1="44" y1="62" x2="1236" y2="62" stroke="#EBDCF0" stroke-width="1"/>
+    <line class="branch-line" x1="62" y1="106" x2="62" y2="268" stroke="#E68AD9" stroke-width="2.5" stroke-linecap="round"/>
     
       <g class="commit c0">
-        <rect class="head-halo" x="52" y="95" width="20" height="20" rx="5" fill="none" stroke="#E1141A" stroke-width="1.5"/>
-        <rect x="56" y="99" width="12" height="12" rx="3" fill="#E1141A" stroke="#FBF3EC" stroke-width="2"/>
-        <text x="90" y="110" font-size="14" font-weight="700" fill="#E1141A">8a32712</text>
-        <rect x="164" y="94" width="110" height="22" rx="6" fill="#F1E2DD" stroke="#F08A80" stroke-width="1"/>
-         <text x="219" y="109" font-size="11.5" font-weight="700" fill="#E1141A" text-anchor="middle">(HEAD -&gt; main)</text>
-        <text x="286" y="110" font-size="15.5" font-weight="700" fill="#1E0B0C">feat: build animated square-grid profile cards</text>
-        <text x="1236" y="110" font-size="13.5" font-weight="400" fill="#7A5E5A" text-anchor="end">2026-12</text>
+        <rect class="head-halo" x="52" y="95" width="20" height="20" rx="5" fill="none" stroke="#DB69CA" stroke-width="1.5"/>
+        <rect x="56" y="99" width="12" height="12" rx="3" fill="#DB69CA" stroke="#FCF7FB" stroke-width="2"/>
+        <text x="90" y="110" font-size="14" font-weight="700" fill="#DB69CA">8a32712</text>
+        <rect x="164" y="94" width="110" height="22" rx="6" fill="#F3E5F1" stroke="#E68AD9" stroke-width="1"/>
+         <text x="219" y="109" font-size="11.5" font-weight="700" fill="#DB69CA" text-anchor="middle">(HEAD -&gt; main)</text>
+        <text x="286" y="110" font-size="15.5" font-weight="700" fill="#1E0B1C">feat: build animated square-grid profile cards</text>
+        <text x="1236" y="110" font-size="13.5" font-weight="400" fill="#7A5B76" text-anchor="end">2026-12</text>
       </g>
     
     
       <g class="commit c1">
         
-        <rect x="56" y="153" width="12" height="12" rx="3" fill="#F08A80" stroke="#FBF3EC" stroke-width="2"/>
-        <text x="90" y="164" font-size="14" font-weight="700" fill="#F08A80">d4d98c1</text>
+        <rect x="56" y="153" width="12" height="12" rx="3" fill="#E68AD9" stroke="#FCF7FB" stroke-width="2"/>
+        <text x="90" y="164" font-size="14" font-weight="700" fill="#E68AD9">d4d98c1</text>
         
-        <text x="166" y="164" font-size="15.5" font-weight="400" fill="#1E0B0C">chore: level up backend architecture &amp; system design</text>
-        <text x="1236" y="164" font-size="13.5" font-weight="400" fill="#7A5E5A" text-anchor="end">2026-12</text>
+        <text x="166" y="164" font-size="15.5" font-weight="400" fill="#1E0B1C">chore: level up backend architecture &amp; system design</text>
+        <text x="1236" y="164" font-size="13.5" font-weight="400" fill="#7A5B76" text-anchor="end">2026-12</text>
       </g>
     
     
       <g class="commit c2">
         
-        <rect x="56" y="207" width="12" height="12" rx="3" fill="#F7C6BF" stroke="#FBF3EC" stroke-width="2"/>
-        <text x="90" y="218" font-size="14" font-weight="700" fill="#F08A80">23114d9</text>
+        <rect x="56" y="207" width="12" height="12" rx="3" fill="#F0B9E8" stroke="#FCF7FB" stroke-width="2"/>
+        <text x="90" y="218" font-size="14" font-weight="700" fill="#E68AD9">23114d9</text>
         
-        <text x="166" y="218" font-size="15.5" font-weight="400" fill="#1E0B0C">ship: Dayflow HRMS for Odoo Hackathon on Vercel</text>
-        <text x="1236" y="218" font-size="13.5" font-weight="400" fill="#7A5E5A" text-anchor="end">2026-08</text>
+        <text x="166" y="218" font-size="15.5" font-weight="400" fill="#1E0B1C">ship: Dayflow HRMS for Odoo Hackathon on Vercel</text>
+        <text x="1236" y="218" font-size="13.5" font-weight="400" fill="#7A5B76" text-anchor="end">2026-08</text>
       </g>
     
     
       <g class="commit c3">
         
-        <rect x="56" y="261" width="12" height="12" rx="3" fill="#F7C6BF" stroke="#FBF3EC" stroke-width="2"/>
-        <text x="90" y="272" font-size="14" font-weight="700" fill="#F08A80">bfa244c</text>
+        <rect x="56" y="261" width="12" height="12" rx="3" fill="#F0B9E8" stroke="#FCF7FB" stroke-width="2"/>
+        <text x="90" y="272" font-size="14" font-weight="700" fill="#E68AD9">bfa244c</text>
         
-        <text x="166" y="272" font-size="15.5" font-weight="400" fill="#1E0B0C">init: started shipping web apps and full-stack tools</text>
-        <text x="1236" y="272" font-size="13.5" font-weight="400" fill="#7A5E5A" text-anchor="end">2024-01</text>
+        <text x="166" y="272" font-size="15.5" font-weight="400" fill="#1E0B1C">init: started shipping web apps and full-stack tools</text>
+        <text x="1236" y="272" font-size="13.5" font-weight="400" fill="#7A5B76" text-anchor="end">2024-01</text>
       </g>
     
   

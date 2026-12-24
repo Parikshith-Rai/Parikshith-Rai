@@ -56,17 +56,17 @@
       }
     }
   ]]></style>
-  <rect x="0.5" y="0.5" width="299" height="87" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="299" height="87" rx="16" fill="#130A12" stroke="#2D1A2B" stroke-width="1"/>
   
-    <rect class="lk l0" x="242" y="14" width="7" height="7" rx="2" fill="#5A0D12"/>
-    <rect class="lk l1" x="252" y="14" width="7" height="7" rx="2" fill="#5A0D12"/>
-    <rect class="lk l2" x="262" y="14" width="7" height="7" rx="2" fill="#9A1218"/>
-    <rect class="lk l3" x="272" y="14" width="7" height="7" rx="2" fill="#E1141A"/>
+    <rect class="lk l0" x="242" y="14" width="7" height="7" rx="2" fill="#57164E"/>
+    <rect class="lk l1" x="252" y="14" width="7" height="7" rx="2" fill="#57164E"/>
+    <rect class="lk l2" x="262" y="14" width="7" height="7" rx="2" fill="#942A85"/>
+    <rect class="lk l3" x="272" y="14" width="7" height="7" rx="2" fill="#DB69CA"/>
     <g class="lb">
-      <rect x="20" y="20" width="48" height="48" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-      <g transform="translate(32, 32) scale(1)" fill="none" stroke="#E1141A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#E1141A"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="8" y1="10.5" x2="8" y2="16.5"/><circle cx="8" cy="7.5" r="0.9" fill="currentColor" stroke="none"/><path d="M12 16.5v-3.6a2.4 2.4 0 0 1 4.8 0v3.6"/><line x1="12" y1="10.5" x2="12" y2="16.5"/></g>
-      <text x="84" y="51" font-size="18" font-weight="700" fill="#FBF3EC">LinkedIn</text>
-      <g transform="translate(262, 42)" fill="none" stroke="#A98F8B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13 13 5"/><path d="M7 5h6v6"/></g>
+      <rect x="20" y="20" width="48" height="48" rx="12" fill="#231121" stroke="#2D1A2B" stroke-width="1"/>
+      <g transform="translate(32, 32) scale(1)" fill="none" stroke="#DB69CA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#DB69CA"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="8" y1="10.5" x2="8" y2="16.5"/><circle cx="8" cy="7.5" r="0.9" fill="currentColor" stroke="none"/><path d="M12 16.5v-3.6a2.4 2.4 0 0 1 4.8 0v3.6"/><line x1="12" y1="10.5" x2="12" y2="16.5"/></g>
+      <text x="84" y="51" font-size="18" font-weight="700" fill="#FCF7FB">LinkedIn</text>
+      <g transform="translate(262, 42)" fill="none" stroke="#B091AC" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13 13 5"/><path d="M7 5h6v6"/></g>
     </g>
   
 </svg>

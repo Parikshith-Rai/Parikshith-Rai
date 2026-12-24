@@ -1142,11 +1142,15 @@ async function renderLanguagesCard(config, palette, data) {
 
   const langSeries = allocateHundredSquares(data.languages ?? [], 5);
 
-  // Distinct cohesive reds/warm tones derived from theme mode
-  const langPalette =
-    palette.card === "#FBF3EC"
-      ? ["#9A0B10", "#E1141A", "#F06E66", "#F6A8A0", "#C89B96", "#E2CFC9"]
-      : ["#FF5A5E", "#E1141A", "#B5181F", "#871419", "#C29B96", "#5E3F41"];
+  // Distinct cohesive tones derived from theme config
+  const langPalette = palette.langPalette ?? [
+    palette.squares[4],
+    palette.squares[3],
+    palette.squares[2],
+    palette.squares[1],
+    palette.secondary,
+    palette.border,
+  ];
 
   const items = langSeries.map((l, idx) => ({
     ...l,
