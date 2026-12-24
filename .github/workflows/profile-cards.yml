@@ -17,12 +17,18 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
 jobs:
   build-cards:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -42,6 +48,8 @@ jobs:
         run: node profile/render.mjs
 
       - name: Commit updated cards if changed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if git diff --quiet && git diff --cached --quiet && [ -z "$(git ls-files --others --exclude-standard profile/cards README.md)" ]; then
             echo "No changes to commit."
@@ -50,5 +58,18 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/cards README.md
-          git commit -m "chore: update profile cards"
-          git push
+          git commit -m "chore: update profile cards [skip ci]"
+          if ! git push; then
+            echo "Push rejected — syncing with origin/main and re-rendering..."
+            git fetch origin main
+            git reset --hard origin/main
+            node profile/fetch.mjs
+            node profile/render.mjs
+            if git diff --quiet && git diff --cached --quiet && [ -z "$(git ls-files --others --exclude-standard profile/cards README.md)" ]; then
+              echo "No changes to commit after sync."
+              exit 0
+            fi
+            git add profile/cards README.md
+            git commit -m "chore: update profile cards [skip ci]"
+            git push
+          fi
