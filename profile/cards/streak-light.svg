@@ -742,6 +742,7 @@
     <rect class="cw w25" x="876" y="140" width="13" height="13" rx="3" fill="#E2E8F0"/>
     <rect class="cw w25" x="876" y="156" width="13" height="13" rx="3" fill="#E2E8F0"/>
     <rect class="cw w25" x="876" y="172" width="13" height="13" rx="3" fill="#1D5EC4"/>
+    <rect class="cw w25" x="876" y="188" width="13" height="13" rx="3" fill="#E2E8F0"/>
     <text x="44" y="242" font-size="11" font-weight="400" fill="#516072">Less</text>
     <rect x="84" y="232" width="12" height="12" rx="2.5" fill="#E2E8F0"/><rect x="101" y="232" width="12" height="12" rx="2.5" fill="#A9C4E8"/><rect x="118" y="232" width="12" height="12" rx="2.5" fill="#5B93D6"/><rect x="135" y="232" width="12" height="12" rx="2.5" fill="#1D5EC4"/><rect x="152" y="232" width="12" height="12" rx="2.5" fill="#0C3170"/>
     <text x="176" y="242" font-size="11" font-weight="400" fill="#516072">More</text>
